@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ismael Santillán — Desarrollador de software</title>
+
+<!-- ==========================================================
+     FUENTES
+     - Space Grotesk: títulos grandes (personalidad técnica)
+     - Inter: texto de lectura
+     - JetBrains Mono: etiquetas tipo "stack tecnológico"
+     ========================================================== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fondo aurora, siempre detrás de todo -->
+  <div class="aurora-layer" aria-hidden="true">
+    <div class="aurora-blob b1"></div>
+    <div class="aurora-blob b2"></div>
+    <div class="aurora-blob b3"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav>
+    <div class="wrap">
+      <div class="brand">ismael<span>.dev</span></div>
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyecto">Proyectos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">DISPONIBLE PARA PROYECTOS</div>
+        <h1>
+          Construyo <span class="accent">software a medida</span><br>
+          para negocios reales.
+        </h1>
+        <p class="sub">
+          Soy Ismael, estudiante de programación en Argentina.
+          Diseño y desarrollo sistemas completos —desde la idea
+          hasta el servidor en producción— para negocios que
+          necesitan algo hecho a su medida, no una plantilla genérica.
+        </p>
+        <div class="cta-row">
+          <a href="#proyecto" class="btn primary">Ver proyecto destacado</a>
+          <a href="#contacto" class="btn ghost">Hablemos de tu negocio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section id="sobre-mi">
+      <div class="wrap">
+        <div class="eyebrow" style="margin-bottom:2px;">SOBRE MÍ</div>
+        <h2>De la consola a producción.</h2>
+        <p class="lead">Mi manera de aprender es construyendo de verdad, no copiando y pegando.</p>
+
+        <div class="about-grid">
+          <div class="avatar-card">
+            <div class="initials">IS</div>
+          </div>
+
+          <div class="about-text">
+            <p>
+              Estudio programación y me interesa un lado muy concreto de esto:
+              <strong>convertir un negocio real en un sistema que funcione todos los días</strong> —
+              pedidos, menús, stock, clientes— no solo ejercicios de práctica.
+            </p>
+            <p>
+              Prefiero entender cada línea de lo que escribo antes que recibir
+              código ya armado. Eso hace que lo que entrego funcione, pero también
+              que pueda explicarte exactamente cómo funciona.
+            </p>
+
+            <div class="timeline">
+              <div class="t-item">
+                <div class="t-dot-col"><div class="t-dot"></div><div class="t-line"></div></div>
+                <div>
+                  <div class="t-title">01 · Consola en Python</div>
+                  <div class="t-desc">Primeras versiones con programación orientada a objetos, sin interfaz gráfica.</div>
+                </div>
+              </div>
+              <div class="t-item">
+                <div class="t-dot-col"><div class="t-dot"></div><div class="t-line"></div></div>
+                <div>
+                  <div class="t-title">02 · Flask + PostgreSQL</div>
+                  <div class="t-desc">Paso a una app web real: base de datos, panel de administración, carga de imágenes.</div>
+                </div>
+              </div>
+              <div class="t-item">
+                <div class="t-dot-col"><div class="t-dot"></div></div>
+                <div>
+                  <div class="t-title">03 · En producción</div>
+                  <div class="t-desc">Deploy en Render, funcionando en vivo para un cliente real.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skills">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Flask</span>
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">HTML / CSS / JS</span>
+              <span class="skill-tag">Cloudinary</span>
+              <span class="skill-tag">Render</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTO DESTACADO ============ -->
+    <section id="proyecto">
+      <div class="wrap">
+        <div class="eyebrow" style="margin-bottom:2px;">PROYECTO DESTACADO</div>
+        <h2>Un sistema real, funcionando hoy.</h2>
+        <p class="lead">No es una maqueta: es un cliente atendiendo pedidos con esto.</p>
+
+        <div class="project-card">
+          <div>
+            <div class="project-tag">CAFÉ BAR VIZZO</div>
+            <h3>Sistema de menú digital + gestión de pedidos</h3>
+            <p>
+              Reemplaza la carta de papel por un menú digital con carrito de compra,
+              detección de mesa por código QR, y un panel de administración completo
+              para que el dueño maneje todo sin tocar código.
+            </p>
+            <ul class="feature-list">
+              <li>Menú por categorías con imágenes de cada producto</li>
+              <li>Carrito, confirmación de pedido y comprobante</li>
+              <li>Panel admin con login, alta/baja/edición de productos</li>
+              <li>Generador de códigos QR por mesa</li>
+              <li>Historial de pedidos, estadísticas de ventas y backup en CSV</li>
+            </ul>
+            <div class="stack-row">
+              <span class="skill-tag">Flask</span>
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">Cloudinary</span>
+              <span class="skill-tag">Render</span>
+            </div>
+            <div class="project-links">
+              <a href="https://cafe-bar-menu.onrender.com" target="_blank" rel="noopener" class="btn primary">Ver demo en vivo</a>
+              <a href="https://github.com/ismaelsantillan279/caf--bar-men-mi-primer-repositorio-" target="_blank" rel="noopener" class="btn ghost">Ver código</a>
+            </div>
+          </div>
+
+          <!-- Mock del producto, hecho en CSS (no es una captura real) -->
+          <div class="browser-mock">
+            <div class="browser-topbar">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="browser-body">
+              <div class="mock-menu-item">
+                <div class="mock-thumb"></div>
+                <div class="mock-info">
+                  <div class="name">Café con leche</div>
+                  <div class="desc">Bebidas calientes</div>
+                </div>
+                <div class="mock-price">$1.200</div>
+              </div>
+              <div class="mock-menu-item">
+                <div class="mock-thumb"></div>
+                <div class="mock-info">
+                  <div class="name">Tostado especial</div>
+                  <div class="desc">Comidas</div>
+                </div>
+                <div class="mock-price">$2.400</div>
+              </div>
+              <div class="mock-menu-item">
+                <div class="mock-thumb"></div>
+                <div class="mock-info">
+                  <div class="name">Limonada</div>
+                  <div class="desc">Bebidas frías</div>
+                </div>
+                <div class="mock-price">$1.800</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Segundo proyecto: en desarrollo -->
+        <div class="project-card project-card--wip">
+          <div>
+            <div class="project-tag">
+              SISTEMA DE GIMNASIO
+              <span class="wip-badge">En desarrollo</span>
+            </div>
+            <h3>Registro de socios y control de asistencia</h3>
+            <p>
+              Sistema para gimnasios que registra socios por DNI, lleva el
+              control de asistencia diaria y genera estadísticas de uso
+              para que el dueño sepa qué días y horarios tienen más movimiento.
+            </p>
+            <ul class="feature-list">
+              <li>Alta de socios identificados por DNI</li>
+              <li>Registro de asistencia con un clic</li>
+              <li>Estadísticas de concurrencia por día y horario</li>
+            </ul>
+            <div class="stack-row">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">localStorage</span>
+            </div>
+          </div>
+
+          <div class="wip-panel">
+            <div class="wip-icon">◐</div>
+            <p>Actualmente en construcción — próximamente demo en vivo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section id="servicios">
+      <div class="wrap">
+        <div class="eyebrow" style="margin-bottom:2px;">SERVICIOS</div>
+        <h2>¿En qué te puedo ayudar?</h2>
+        <p class="lead">Sistemas a medida, pensados para que los uses desde el primer día.</p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">◆</div>
+            <h3>Menú / catálogo digital</h3>
+            <p>Para bares, restaurantes o comercios: menú online, carrito y panel de administración.</p>
+            <div class="service-price">Desde $XX.XXX</div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">◆</div>
+            <h3>Gestión de turnos y socios</h3>
+            <p>Registro de clientes o socios, control de asistencia y estadísticas de uso.</p>
+            <div class="service-price">Desde $XX.XXX</div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">◆</div>
+            <h3>A medida</h3>
+            <p>¿Tenés una necesidad puntual? Conversamos y armamos el sistema que haga falta.</p>
+            <div class="service-price">Cotización a medida</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto">
+      <div class="wrap">
+        <div class="contact-box">
+          <h2>¿Tenés un negocio y necesitás un sistema así?</h2>
+          <p>
+            Puedo diseñar y construir el sistema que tu negocio necesita:
+            menús digitales, gestión de turnos, control de stock, lo que haga falta.
+          </p>
+          <div class="contact-links">
+            <!-- TODO Ismael: reemplazá estos datos por los tuyos -->
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ismaelsantillan279@gmail.com&su=Consulta&body=Hola%20Ismael..." target="_blank" rel="noopener" class="btn primary">Escribime un email</a>
+            <a href="https://github.com/ismaelsantillan279" target="_blank" rel="noopener" class="btn ghost">GitHub</a>
+            <a href="https://wa.me/549XXXXXXXXXX" target="_blank" rel="noopener" class="btn ghost">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Hecho por Ismael Santillán · Argentina · 2026
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
